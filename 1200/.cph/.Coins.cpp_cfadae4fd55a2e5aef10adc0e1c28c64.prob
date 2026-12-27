@@ -1,0 +1,1 @@
+{"name":"Local: Coins","url":"c:\\Users\\ultra\\Desktop\\codeforces\\1200\\Coins.cpp","tests":[{"id":1798374174313,"input":"A>B\nC<B\nA>C\n","output":"ACB"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\ultra\\Desktop\\codeforces\\1200\\Coins.cpp","group":"local","local":true}
